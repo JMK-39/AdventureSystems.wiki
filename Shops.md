@@ -1,0 +1,21 @@
+**English** | [简体中文](商店编辑)
+
+# Shop authoring
+
+The shop supports buying items and selling materials, with visual editors for entries, currencies, quest conditions, and reward pools.
+
+- Set display items, names, descriptions, pages, prices, and item quantities.
+- Charge a configured wallet currency or an ordinary payment item.
+- Gate entries behind selected FTB quests and a required number of completed prerequisites.
+- Apply per-player purchase limits and timed cooldowns.
+- Offer fixed items, weighted random rewards (including empty outcomes), selectable rewards, and administrator-authored command rewards.
+- Preserve item data for NBT-bearing entries rather than reducing every stack to its item ID.
+- Where the optional integrations and access conditions are satisfied, include supported Sophisticated Backpack or Refined Storage materials in shop operations. The interface shows these sources separately.
+
+New configurations start with empty buy/sell lists. A blank shop therefore normally needs authored entries. Shop editing requires **permission level 2**; command rewards are maintained by administrators because they execute with server authority.
+
+A practical setup is to define valid currencies first, create a simple fixed-price entry, test a purchase and material sale, and then add quest gates or reward pools.
+
+**Version-specific item data:** references to NBT on this page describe Forge 1.20.1. NeoForge 1.21.1 uses native data components. See [Versions and item data](Versions-and-Item-Data); old item NBT is not converted.
+
+[Tutorial](Tutorial) · [Home](Home)
