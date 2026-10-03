@@ -28,4 +28,4 @@ Tips appear in the lower-left corner on loading/world transition screens and the
 {"stage":"game","text":"A general pause-menu tip.","time":5000}
 ```
 
-From 26.10.4, newly generated default files include a general any-stage tip. Existing custom files are preserved; if yours only contain conditional game tips, add an unconditional entry and reload resources or reconnect. Loading-only entries remain hidden in the pause menu.
+From 26.10.4, newly generated default files include six general any-stage tips, each with a six-second display time. The renderer selects another eligible tip when the current time expires; random selection can repeat an entry. Existing custom files are preserved; if yours only contain conditional game tips, add an unconditional entry and reload resources or reconnect. Loading-only entries remain hidden in the pause menu.
