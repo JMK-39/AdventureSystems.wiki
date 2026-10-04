@@ -29,3 +29,5 @@ Tips appear in the lower-left corner on loading/world transition screens and the
 ```
 
 From 26.10.4, newly generated default files include six general any-stage tips, each with a six-second display time. The renderer selects another eligible tip when the current time expires; random selection can repeat an entry. Existing custom files are preserved; if yours only contain conditional game tips, add an unconditional entry and reload resources or reconnect. Loading-only entries remain hidden in the pause menu.
+
+In a small window, the condition list scrolls above Save and Back. Use its wheel or scrollbar to reach lower conditions; right-click deletion and item hover follow the visible row positions. Registry selectors place Search below their title and Cancel button.

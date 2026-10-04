@@ -19,3 +19,5 @@ A practical setup is to define valid currencies first, create a simple fixed-pri
 **Version-specific item data:** references to NBT on this page describe Forge 1.20.1. NeoForge 1.21.1 uses native data components. See [Versions and item data](Versions-and-Item-Data); old item NBT is not converted.
 
 [Tutorial](Tutorial) · [Home](Home)
+
+Long names, labels and descriptions scroll inside their own interface area while keeping colors. Item icons keep a separate space; reward and quest pickers appear above the detail panel. Reward-pool instructions and the toolbar occupy separate rows.
