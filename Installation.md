@@ -2,7 +2,7 @@
 
 # Requirements
 
-Install Adventure Systems and KineticCore 26.10.3+ on both client and server. Java 21 is required for both supported nodes.
+Install Adventure Systems and KineticCore 26.10.3+ on both client and server. Required Java versions are **17** for Forge 1.20.1, **21** for NeoForge 1.21.1, and **25** for NeoForge 26.1.2.
 
 | Minecraft | Loader | Required dependencies |
 |---|---|---|
@@ -13,6 +13,6 @@ Refined Storage, Sophisticated Backpacks and JEI integrations are optional. Arch
 
 Open the unified configuration center with **F6**. Wallet access defaults to **U** while equipped in Curios; quest navigation defaults to **G** over an item.
 
-26.1.2 is reserved and disabled; no release for that node is provided.
+26.1.2 uses NeoForge 26.1.2+ and Java 25; install dependencies matching that node.
 
 [Tutorial](Tutorial) · [Home](Home)
