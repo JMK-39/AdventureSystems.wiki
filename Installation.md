@@ -2,7 +2,7 @@
 
 # Requirements
 
-Install Adventure Systems and KineticCore 26.10.3+ on both client and server. Required Java versions are **17** for Forge 1.20.1, **21** for NeoForge 1.21.1, and **25** for NeoForge 26.1.2.
+Install Adventure Systems and KineticCore 26.10.7+ (Forge 1.20.1; 26.10.5+ NeoForge) on both client and server. Required Java versions are **17** for Forge 1.20.1, **21** for NeoForge 1.21.1, and **25** for NeoForge 26.1.2.
 
 | Minecraft | Loader | Required dependencies |
 |---|---|---|
