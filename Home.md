@@ -2,7 +2,7 @@
 
 ## English
 
-Detailed tutorials are split into English and Chinese pages, following KineticCore. This local draft is pending publication.
+Detailed tutorials are split into English and Chinese pages, following KineticCore.
 
 - [Tutorial](Tutorial)
 - [Requirements](Installation)
@@ -19,7 +19,7 @@ Detailed tutorials are split into English and Chinese pages, following KineticCo
 
 ## 简体中文
 
-按核心格式将教程分为中英文独立页面，并在页首互链。本地草稿待上线。
+按核心格式将教程分为中英文独立页面，并在页首互链。
 
 - [使用教程](使用教程)
 - [运行环境](安装与入口)

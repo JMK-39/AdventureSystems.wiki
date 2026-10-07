@@ -2,7 +2,7 @@
 
 # AdventureSystems Tutorial
 
-Equipment progression, currency wallets, shops, FTB Quests navigation and contextual tips. These local Wiki pages are pending publication.
+Equipment progression, currency wallets, shops, FTB Quests navigation and contextual tips. Choose a topic below; English and Chinese topics are available on separate pages.
 
 - [Requirements](Installation)
 - [Accessories and progression](Accessories)
