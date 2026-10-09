@@ -10,6 +10,4 @@ Use `AdventureText.translatable` for styled translations and `AdventureText.lite
 
 ## Text inside fixed areas
 
-Keep styled `Component` values intact. Use KineticGraphics `scrollingText`, `scrollingTextCentered` or `scrollingTextRight` with a width calculated from the next control or panel edge, leaving four pixels of clearance. The Core API clips and scrolls overflowing text; do not flatten it or shorten translations. Item buttons reserve a separate icon area. Check English and Chinese at 854×480 and a larger window with automatic GUI scale.
-
-The opt-in `:1.21.1-neoforge:guiValidationJar` task builds a separate screenshot fixture. It requires `-Dadventuresystems.guiValidation=true`, supports phase/page/output filters and never enters release JARs. It uses unsaved drafts; run it only with a copied test world and backed-up settings. The 26.1.2 stand-in JUnit harness remains disabled; building that node is not a GUI runtime test.
+Keep styled `Component` values intact. Use KineticGraphics `scrollingText`, `scrollingTextCentered` or `scrollingTextRight` with a width calculated from the next control or panel edge, leaving four pixels of clearance. The Core API clips and scrolls overflowing text; do not flatten it or shorten translations. Item buttons reserve a separate icon area.
