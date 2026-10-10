@@ -4,6 +4,8 @@
 
 The shop supports buying items and selling materials, with visual editors for entries, currencies, quest conditions, and reward pools.
 
+Use the upper-left Back, Cancel, or Done button to return from the shop and its editors or pickers. Shop entry Cancel still discards that entry draft. Navigation has its own header space; titles scroll beside it, while item grids, lists, and editing controls keep their layout.
+
 - Set display items, names, descriptions, pages, prices, and item quantities.
 - Charge a configured wallet currency or an ordinary payment item.
 - Gate entries behind selected FTB quests and a required number of completed prerequisites.

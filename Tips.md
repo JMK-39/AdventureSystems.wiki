@@ -10,6 +10,8 @@ Tips can be authored per language for loading and in-world/pause contexts. Each 
 
 The editor includes condition selectors and timing controls. While connected, clients request the server's tips for their selected language; local files provide fallback behavior. Editing server-managed tip content requires permission level 2.
 
+The tip editor's Back button is at the lower left because search and editing controls already occupy its header. New is beside Back, and Save stays in the footer. Timing and registry selectors place Cancel at the upper left, with their titles bounded beside it.
+
 **Version-specific item data:** references to NBT on this page describe Forge 1.20.1. NeoForge 1.21.1 uses native data components. See [Versions and item data](Versions-and-Item-Data); old item NBT is not converted.
 
 [Tutorial](Tutorial) · [Home](Home)

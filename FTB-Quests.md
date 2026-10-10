@@ -10,6 +10,8 @@
 
 Bindings support item/tag targets and optional NBT matching. Local favorites and item blacklists help keep the quest picker useful. JEI support supplies hovered items when that integration is present. These bindings navigate existing quests; they do not create an FTB quest book.
 
+The binding editor and multi-quest picker place Done at the upper left; the batch-submission dialog places Cancel there. These controls retain their existing return behavior, and the task lists, item grids, and submission fields keep their layout.
+
 Batch submission has deliberate eligibility checks: the quest must be repeatable, contain a single supported resource-consuming item task with one accepted display item, and have a supported single reward. Crafting-only and task-screen-only tasks are excluded, and the player's team must be able to start the quest. It is not a universal bulk-complete button for every task type.
 
 **Version-specific item data:** references to NBT on this page describe Forge 1.20.1. NeoForge 1.21.1 uses native data components. See [Versions and item data](Versions-and-Item-Data); old item NBT is not converted.
