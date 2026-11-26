@@ -4,11 +4,15 @@
 
 The shop supports buying items and selling materials, with visual editors for entries, currencies, quest conditions, and reward pools.
 
-**In-game demo**
+### Name and price a shop product
 
-Open a shop entry as an administrator and use the item slots to set its product and payment. Configure the reward pool and link any required FTB quests. Players can check those requirements in the product details.
+Price a diamond pickaxe at 12 emeralds, name it Expedition Supplies and save. The shop then lists the product with the new name and price.
 
-![Captured shop entry, reward pool, quest requirements and product details](https://raw.githubusercontent.com/wiki/JMK-39/AdventureSystems/media/showcase-20261126/en/adventure-shop-editor.gif)
+![Setting a diamond pickaxe's price and name and saving it to the AdventureSystems shop](https://raw.githubusercontent.com/wiki/JMK-39/AdventureSystems/media/tutorials-20261126/en.gif)
+
+#### Narrated walkthrough
+
+https://github.com/user-attachments/assets/984539e2-b0de-499f-b519-fb99137529cb
 
 Use the upper-left Back, Cancel, or Done button to return from the shop and its editors or pickers. Shop entry Cancel still discards that entry draft. Navigation has its own header space; titles scroll beside it, while item grids, lists, and editing controls keep their layout.
 
