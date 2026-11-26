@@ -1,0 +1,11 @@
+1
+00:00:00,480 --> 00:00:05,110
+This diamond pickaxe costs emeralds. Set the price to twelve.
+
+2
+00:00:06,732 --> 00:00:09,362
+Give the product a name, then save it.
+
+3
+00:00:15,950 --> 00:00:19,570
+Back in the shop, the name and price have both updated.

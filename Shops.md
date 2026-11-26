@@ -8,11 +8,10 @@ The shop supports buying items and selling materials, with visual editors for en
 
 Price a diamond pickaxe at 12 emeralds, name it Expedition Supplies and save. The shop then lists the product with the new name and price.
 
-![Setting a diamond pickaxe's price and name and saving it to the AdventureSystems shop](https://raw.githubusercontent.com/wiki/JMK-39/AdventureSystems/media/tutorials-20261126/en.gif)
+![Setting a diamond pickaxe's price and name and saving it to the AdventureSystems shop](https://raw.githubusercontent.com/wiki/JMK-39/AdventureSystems/media/bilingual-editors/AdventureSystems/en.gif)
 
-#### Narrated walkthrough
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/AdventureSystems/media/bilingual-editors/AdventureSystems/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/AdventureSystems/media/bilingual-editors/AdventureSystems/en.srt)
 
-https://github.com/user-attachments/assets/984539e2-b0de-499f-b519-fb99137529cb
 
 Use the upper-left Back, Cancel, or Done button to return from the shop and its editors or pickers. Shop entry Cancel still discards that entry draft. Navigation has its own header space; titles scroll beside it, while item grids, lists, and editing controls keep their layout.
 
